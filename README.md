@@ -21,6 +21,7 @@
 - [A Programming Paradigm for Spatiotemporal Composability](tr/dynamic-composition-2026.md)：`oss://lengmo-asserts/papers/engineer/dynamic-composition-2026.pdf`
 - [Scaling Memcache at Facebook](tr/scaling-memcache-at-facebook-2013.md)：`oss://lengmo-asserts/papers/distributed-systems/scaling-memcache-at-facebook-2013.pdf`
 - [Silent Data Corruptions at Scale](tr/slient-data-corruptions-at-scale-2021.md)：`oss://lengmo-asserts/papers/machine/slient-data-corruptions-at-scale-2021.pdf`
+- [Site Reliability Engineering (2nd Edition)](tr/google-sre-2026.md)：`oss://lengmo-asserts/books/google-sre-2026.epub`
 - [Software Architecture: The Hard Parts](tr/software-architecture-2021.md)：`oss://lengmo-asserts/books/software-architecture-2021.pdf`
 - [QuePaxa: Escaping the Tyranny of Timeouts in Consensus](tr/que-paxa-2023.md)：`oss://lengmo-asserts/papers/distributed-systems/que-paxa-2023.pdf`
 - [Start Small, Stay Small: A Developer's Guide to Launching a Startup](tr/start-small-stay-small-2010.md)：`oss://lengmo-asserts/books/start-small-stay-small-2010.pdf`
