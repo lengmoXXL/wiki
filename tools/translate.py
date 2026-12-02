@@ -60,12 +60,12 @@ def split_chunks(text: str, limit: int) -> list[str]:
     return chunks
 
 
-def translate_chunk(chunk: str, args, key: str) -> str:
+def translate_chunk(chunk: str, args, key: str, terms) -> str:
     if chunk.lstrip().startswith("!["):
         return chunk
     options = {"source_lang": args.source, "target_lang": args.target}
-    if args.terms:
-        options["terms"] = json.loads(Path(args.terms).read_text(encoding="utf-8"))
+    if terms:
+        options["terms"] = terms
     if args.domains:
         options["domains"] = args.domains
     body = json.dumps({
@@ -74,7 +74,6 @@ def translate_chunk(chunk: str, args, key: str) -> str:
         "translation_options": options,
     }).encode()
     cache_dir = Path(args.cache_dir)
-    cache_dir.mkdir(parents=True, exist_ok=True)
     digest = hashlib.sha1(body).hexdigest()
     cache_file = cache_dir / f"{digest}.txt"
     if cache_file.exists():
@@ -96,7 +95,6 @@ def translate_chunk(chunk: str, args, key: str) -> str:
                 time.sleep(30 * (attempt + 1))
             else:
                 time.sleep(2 ** attempt)
-    raise RuntimeError("unreachable")
 
 
 def main() -> int:
@@ -121,10 +119,12 @@ def main() -> int:
 
     text = Path(args.input).read_text(encoding="utf-8")
     chunks = split_chunks(text, args.chunk_chars)
+    Path(args.cache_dir).mkdir(parents=True, exist_ok=True)
+    terms = json.loads(Path(args.terms).read_text(encoding="utf-8")) if args.terms else None
     print(f"{len(chunks)} 块，{args.workers} 并发", flush=True)
     done = 0
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
-        futures = [pool.submit(translate_chunk, c, args, key) for c in chunks]
+        futures = [pool.submit(translate_chunk, c, args, key, terms) for c in chunks]
         results = []
         for fut in futures:
             results.append(fut.result())
