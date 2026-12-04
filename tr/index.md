@@ -46,3 +46,5 @@
 - [OI Wiki](https://oi-wiki.org)：算法竞赛社区维护的知识库，数据结构与算法讲解系统、持续更新
 - [Mitchell Hashimoto](https://mitchellh.com)：Vagrant、Terraform 与 Ghostty 作者的个人博客，
   涉及系统编程、终端与工程实践
+- [Comprehensive Rust](https://google.github.io/comprehensive-rust/zh-CN/running-the-course.html)：
+  Google 开源的 Rust 培训课程（中文版），含课程运行说明
