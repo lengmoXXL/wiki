@@ -5,6 +5,7 @@
 - [Designing Data-Intensive Applications](ddia-2026.md)
 - [A Programming Paradigm for Spatiotemporal Composability](dynamic-composition-2026.md)
 - [Site Reliability Engineering](google-sre-2026.md)
+- [Software Architecture Made Simple](software-arch-made-simple-2026.md)
 - [Building Event-Driven Microservices](build-event-driven-microservices-2025.md)
 - [控制论与科学方法论](控制论与科学方法论-2025.md)
 - [Learning eBPF](learning-ebpf-2023.md)

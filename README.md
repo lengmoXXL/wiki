@@ -23,6 +23,7 @@
 - [Silent Data Corruptions at Scale](tr/slient-data-corruptions-at-scale-2021.md)：`oss://lengmo-asserts/papers/machine/slient-data-corruptions-at-scale-2021.pdf`
 - [Site Reliability Engineering (2nd Edition)](tr/google-sre-2026.md)：`oss://lengmo-asserts/books/google-sre-2026.epub`
 - [Software Architecture: The Hard Parts](tr/software-architecture-2021.md)：`oss://lengmo-asserts/books/software-architecture-2021.pdf`
+- [Software Architecture Made Simple](tr/software-arch-made-simple-2026.md)：`oss://lengmo-asserts/books/software-arch-made-simple-2026.pdf`
 - [QuePaxa: Escaping the Tyranny of Timeouts in Consensus](tr/que-paxa-2023.md)：`oss://lengmo-asserts/papers/distributed-systems/que-paxa-2023.pdf`
 - [Start Small, Stay Small: A Developer's Guide to Launching a Startup](tr/start-small-stay-small-2010.md)：`oss://lengmo-asserts/books/start-small-stay-small-2010.pdf`
 - [The Pragmatic Programmer](tr/pragmatic-programmer-2020.md)：`oss://lengmo-asserts/books/pragmatic-programmer-2020.pdf`（中文版，仅校对）
